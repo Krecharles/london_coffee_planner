@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --color-amber-550: #d97706;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
